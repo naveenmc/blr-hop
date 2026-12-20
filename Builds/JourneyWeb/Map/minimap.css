@@ -8,4 +8,5 @@
 #mini-map-credit { position: absolute; inset: auto 0 0; height: 17px; padding: 0 8px; color: #d7f6ff; background: #10263d; font: 10px/17px system-ui, sans-serif; }
 #mini-map-credit a { color: inherit; }
 .mini-map-avatar { width: 0; height: 0; border-left: 8px solid transparent; border-right: 8px solid transparent; border-bottom: 19px solid #00bfe9; filter: drop-shadow(0 1px 2px #09243b); }
+.mini-map-avatar span { position: absolute; top: 19px; left: -15px; padding: 1px 4px; border-radius: 5px; color: #fff; background: #0a3e60; font: bold 9px/11px system-ui, sans-serif; }
 @media (max-height: 620px) { #mini-map-toggle { bottom: calc(95px + env(safe-area-inset-bottom)); } #mini-map-card { bottom: calc(140px + env(safe-area-inset-bottom)); height: 180px; } }

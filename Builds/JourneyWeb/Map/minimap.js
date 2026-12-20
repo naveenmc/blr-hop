@@ -51,6 +51,10 @@
       const arrow = document.createElement('div');
       arrow.className = 'mini-map-avatar';
       arrow.setAttribute('aria-label', 'Your live location');
+      arrow.title = 'Your avatar · live GPS position';
+      const label = document.createElement('span');
+      label.textContent = 'YOU';
+      arrow.appendChild(label);
       marker = new maplibregl.Marker({ element: arrow, rotationAlignment: 'map' }).setLngLat(location).addTo(map);
     }
     marker.setLngLat(location);
